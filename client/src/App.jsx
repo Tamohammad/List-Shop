@@ -79,7 +79,8 @@ export default function App() {
           <Route path="*" element={<Error />} />
         )}
       </Routes>
-      <footer>&copy; 2023 FT4 & Co.</footer>
+      <footer>&copy; 2023 Mohammad Ahmadi.</footer>
+
     </div>
   );
 }

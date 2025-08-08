@@ -1,4 +1,4 @@
-# FT4 Shop App
+# Shop App
 
 - Must have
 
